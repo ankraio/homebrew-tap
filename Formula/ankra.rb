@@ -18,23 +18,23 @@ class Ankra < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ankraio/ankra-cli/releases/download/v0.92.0/ankra-cli-darwin-arm64"
-      sha256 "3f660f9035a07a606be275cd63d98c29e2a847b12583f8289c18554b54676e66"
+      url "https://github.com/ankraio/ankra-cli/releases/download/v0.93.0/ankra-cli-darwin-arm64"
+      sha256 "692eec65a5b9a8d20bca025aabdb18eff55ac94936c320f5b4dba76150114eba"
     end
     on_intel do
-      url "https://github.com/ankraio/ankra-cli/releases/download/v0.92.0/ankra-cli-darwin-amd64"
-      sha256 "bb61813893cbe48f49135c65fbf81955b692780c5893396c2a167db7ea8c263f"
+      url "https://github.com/ankraio/ankra-cli/releases/download/v0.93.0/ankra-cli-darwin-amd64"
+      sha256 "196159539966dd78a608ea712ced71acb7a96927db73420db325f4d33f44a2ec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ankraio/ankra-cli/releases/download/v0.92.0/ankra-cli-linux-arm64"
-      sha256 "bf1a2207ea28b176c9a625db0d8c41d096330a5ae12c62254f968f01d19f8cab"
+      url "https://github.com/ankraio/ankra-cli/releases/download/v0.93.0/ankra-cli-linux-arm64"
+      sha256 "7d848492b961f3cc7777b84c578b9c517f8caaa75928581533667bb681424d10"
     end
     on_intel do
-      url "https://github.com/ankraio/ankra-cli/releases/download/v0.92.0/ankra-cli-linux-amd64"
-      sha256 "92b2786575088149f7ab08afb352d82df93c718e4351299703b55dd6241fe7df"
+      url "https://github.com/ankraio/ankra-cli/releases/download/v0.93.0/ankra-cli-linux-amd64"
+      sha256 "d7bfde96900fc2426df58bb1a19c9d72bf0654792aa7c21cd83427424f604699"
     end
   end
 
